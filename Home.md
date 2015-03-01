@@ -2,7 +2,7 @@
 
 ## Document Embedding with Paragarph Vectors
 
-Paragraph Vectors has been recently proposed as an unsupervised method for
+Abstract: Paragraph Vectors has been recently proposed as an unsupervised method for
 learning distributed representations for pieces of texts. In their work, the authors
 showed that the method can learn an embedding of movie review texts which can
 be leveraged for sentiment analysis. That proof of concept, while encouraging,
