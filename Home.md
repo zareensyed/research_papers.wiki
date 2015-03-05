@@ -15,3 +15,10 @@ Abstract: Paragraph Vectors has been recently proposed as an unsupervised method
 was rather narrow. Here we consider tasks other than sentiment analysis, provide a more thorough comparison of Paragraph Vectors to other document modelling algorithms such as Latent Dirichlet Allocation, and evaluate performance of the method as we vary the dimensionality of the learned representation. We benchmarked
 the models on three document similarity tasks, two from Wikipedia, one from arXiv. We observe that the Paragraph Vector method performs significantly better than LDA on two of the tasks, and propose a simple improvement to enhance embedding quality. Somewhat surprisingly, we also show that much like word embeddings, vector operations on Paragraph Vectors can perform useful semantic results. 
 
+## Convolutional Neural Networks for Sentence Classification
+
+http://emnlp2014.org/papers/pdf/EMNLP2014181.pdf
+
+Interesting comparisons are presented on different sentence classification datasets.
+
+Source Code: https://github.com/yoonkim/CNN_sentence/blob/master/conv_net_classes.py
